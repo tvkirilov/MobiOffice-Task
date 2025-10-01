@@ -17,15 +17,6 @@ public abstract class BaseTest {
         DriverFactory.createDriver();
         driver = DriverFactory.getDriver();
     }
-/*
-    @BeforeMethod(alwaysRun = true)
-    public void resetApp() {
-        driver.terminateApp("com.mobisystems.office");
-        driver.startActivity(new Activity(
-                "com.mobisystems.office",
-                "com.mobisystems.office.files.FileBrowser"
-        ));
-    }*/
 
     @AfterClass(alwaysRun = true)
     public void tearDown() {
